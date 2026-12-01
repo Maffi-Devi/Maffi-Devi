@@ -53,7 +53,7 @@ I train machine learning models, build LLM agents that run in production every d
 | **AI Blogging Agent**<br>[Blog](https://anwebservices.blogspot.com/) · [Code](https://github.com/Maffi-Devi/AI-Blogging-Agent) | Researches, writes and publishes one post a day for A&N Web Services. A rule validator and an independent AI editor fact-check every post; a failing post is not published | 49 posts since Oct 2026; **778** statements fact-checked, 135 removed or rewritten |
 | **Multi-agent SEO Pipeline** | Topic, writer and SEO agents with live search data, publishing to Blogger, Dev.to, Hashnode and WordPress | **6** researched articles a day |
 | **DigitalKawach**<br>[Website](https://digitalkawach.com) · [Code](https://github.com/Maffi-Devi/Digitalkawach) | Scam detection for SMS, calls, links and email: rule engine, LLM analysis (Groq LLaMA) and VirusTotal URL reputation | Round 2, India AI Impact Buildathon 2026 (**40,000+** participants) |
-| **EduTrack**<br>[Live](https://maffi.pythonanywhere.com) · [Code](https://github.com/Maffi-Devi/EduTrack) | Student performance analyzer with GPA, targets, PDF reports, admin analytics and an AI tutor | Flask + SQL, deployed |
+| **EduTrack**<br>[Live](https://maffi.pythonanywhere.com) · [Demo](https://maffi-devi.github.io/EduTrack/) · [Code](https://github.com/Maffi-Devi/EduTrack) | Student performance analyzer with GPA, targets, PDF reports, admin analytics and an AI tutor | Flask + SQL, deployed |
 
 ## Tech stack
 
