@@ -16,6 +16,35 @@ I train machine learning models, build LLM agents that run in production every d
 - **Education:** MCA, Kurukshetra University · NIELIT A-Level (AI) · B.A. Mathematics
 - **Open to:** AI, ML and software engineer roles in Australia or remote
 
+## Featured work
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/Maffi-Devi/KrishiMitra-AI-Farming-Assistant"><img src="assets/krishimitra.gif" alt="KrishiMitra demo" width="100%"></a>
+      <br><b><a href="https://github.com/Maffi-Devi/KrishiMitra-AI-Farming-Assistant">KrishiMitra</a></b>
+      <br><sub>Crop ML 99.5% · leaf-disease CNN 91.1% · Hindi/English chatbot</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/Maffi-Devi/AI-Blogging-Agent"><img src="assets/blog.gif" alt="AI Blogging Agent demo" width="100%"></a>
+      <br><b><a href="https://github.com/Maffi-Devi/AI-Blogging-Agent">AI Blogging Agent</a></b>
+      <br><sub>LLM writer + independent AI fact-checker · 49 posts published</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/Maffi-Devi/Digitalkawach"><img src="assets/digitalkawach.gif" alt="DigitalKawach demo" width="100%"></a>
+      <br><b><a href="https://github.com/Maffi-Devi/Digitalkawach">DigitalKawach</a></b>
+      <br><sub>Scam detection API · Groq LLaMA + rule engine + VirusTotal</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/Maffi-Devi/EduTrack"><img src="assets/edutrack.gif" alt="EduTrack demo" width="100%"></a>
+      <br><b><a href="https://github.com/Maffi-Devi/EduTrack">EduTrack</a></b>
+      <br><sub>Student analytics · GPA, targets, PDF reports, AI study assistant</sub>
+    </td>
+  </tr>
+</table>
+
 ## AI projects
 
 | Project | What it does | Results |
