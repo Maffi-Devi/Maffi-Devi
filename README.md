@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:12091f,55:3b1d74,100:8f5cff&height=190&section=header&text=Maffi%20Bhall&fontSize=50&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=AI%20Engineer%20%C2%B7%20Machine%20Learning%20and%20LLM%20Agents&descSize=17&descAlignY=58" alt="Maffi Bhall, AI Engineer, Machine Learning and LLM Agents" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:12091f,55:3b1d74,100:8f5cff&height=190&section=header&text=Maffi%20Bhall&fontSize=50&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=AI%20Engineer%20%C2%B7%20LLM%20Agents%20and%20Automation&descSize=17&descAlignY=58" alt="Maffi Bhall, AI Engineer, LLM Agents and Automation" width="100%">
 </p>
 
 <p align="center">
@@ -9,51 +9,20 @@
   <a href="mailto:bhallmaffi@gmail.com"><img src="https://img.shields.io/badge/Email-bhallmaffi%40gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-I train machine learning models, build LLM agents that run in production every day, and ship the web apps around them. I run [A&N Web Services](https://www.anwebservice.com) and teach AI and programming at Zed-King Group of Institutions, Kaithal, India (2,000+ students since 2022).
+**I build AI agents that do real work every day, and teach others to build them.**
 
-- **Next up:** a Hinglish scam-message dataset and model for DigitalKawach, compared against an LLM on the same test set
-- **Learning:** deep learning, RAG and AWS (AI Practitioner)
-- **Education:** MCA, Kurukshetra University · NIELIT A-Level (AI) · B.A. Mathematics
-- **Open to:** AI, ML and software engineer roles in Australia or remote
+One of my agents researches, writes and fact-checks a blog post daily. I also train machine learning models and teach AI and programming at Zed-King Group of Institutions, Kaithal, India (2,000+ students since 2022).
+
+- **Education:** MCA, Kurukshetra University (in progress) · NIELIT A-Level (AI) · B.A. Mathematics
+- **Open to:** AI engineer roles, remote or in Australia
 
 ## Featured work
 
-<table>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/Maffi-Devi/KrishiMitra-AI-Farming-Assistant"><img src="assets/krishimitra.gif" alt="KrishiMitra demo" width="100%"></a>
-      <br><b><a href="https://github.com/Maffi-Devi/KrishiMitra-AI-Farming-Assistant">KrishiMitra</a></b>
-      <br><sub>Crop ML 99.5% · leaf-disease CNN 91.1% · Hindi/English chatbot</sub>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/Maffi-Devi/AI-Blogging-Agent"><img src="assets/blog.gif" alt="AI Blogging Agent demo" width="100%"></a>
-      <br><b><a href="https://github.com/Maffi-Devi/AI-Blogging-Agent">AI Blogging Agent</a></b>
-      <br><sub>LLM writer + independent AI fact-checker · 49 posts published</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/Maffi-Devi/Digitalkawach"><img src="assets/digitalkawach.gif" alt="DigitalKawach demo" width="100%"></a>
-      <br><b><a href="https://github.com/Maffi-Devi/Digitalkawach">DigitalKawach</a></b>
-      <br><sub>Scam detection API · Groq LLaMA + rule engine + VirusTotal</sub>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/Maffi-Devi/EduTrack"><img src="assets/edutrack.gif" alt="EduTrack demo" width="100%"></a>
-      <br><b><a href="https://github.com/Maffi-Devi/EduTrack">EduTrack</a></b>
-      <br><sub>Student analytics · GPA, targets, PDF reports, AI study assistant</sub>
-    </td>
-  </tr>
-</table>
-
-## AI projects
-
 | Project | What it does | Results |
 | --- | --- | --- |
-| **KrishiMitra**<br>[Live demo](https://nitubhall-krishimitra.static.hf.space) · [Results](https://github.com/Maffi-Devi/KrishiMitra-AI-Farming-Assistant) | Crop recommendation, leaf-disease detection from a photo and a Hindi/English farming chatbot. Models exported to TensorFlow.js and run in the browser | Crop: 7 classifiers compared, **99.5%** test accuracy<br>Leaf disease (19 classes): **91.1%** MobileNetV2 vs 74.6% custom CNN |
-| **AI Blogging Agent**<br>[Blog](https://anwebservices.blogspot.com/) · [Code](https://github.com/Maffi-Devi/AI-Blogging-Agent) | Researches, writes and publishes one post a day for A&N Web Services. A rule validator and an independent AI editor fact-check every post; a failing post is not published | 49 posts since Oct 2026; **778** statements fact-checked, 135 removed or rewritten |
-| **Multi-agent SEO Pipeline** | Topic, writer and SEO agents with live search data, publishing to Blogger, Dev.to, Hashnode and WordPress | **6** researched articles a day |
-| **DigitalKawach**<br>[Website](https://digitalkawach.com) · [Code](https://github.com/Maffi-Devi/Digitalkawach) | Scam detection for SMS, calls, links and email: rule engine, LLM analysis (Groq LLaMA) and VirusTotal URL reputation | Round 2, India AI Impact Buildathon 2026 (**40,000+** participants) |
-| **EduTrack**<br>[Live](https://maffi.pythonanywhere.com) · [Demo](https://maffi-devi.github.io/EduTrack/) · [Code](https://github.com/Maffi-Devi/EduTrack) | Student performance analyzer with GPA, targets, PDF reports, admin analytics and an AI tutor | Flask + SQL, deployed |
+| **AI Blogging Agent**<br>[Blog](https://anwebservices.blogspot.com/) · [Code](https://github.com/Maffi-Devi/AI-Blogging-Agent)<br><a href="https://github.com/Maffi-Devi/AI-Blogging-Agent"><img src="assets/blog.gif" alt="AI Blogging Agent demo" width="260"></a> | Researches, writes and publishes one post a day. A rule validator and an independent AI editor check every post; a failing post is not published | **69** posts since Oct 2026; **1,093** statements checked, 174 fixed or removed |
+| **KrishiMitra**<br>[Live demo](https://nitubhall-krishimitra.static.hf.space) · [Results](https://github.com/Maffi-Devi/KrishiMitra-AI-Farming-Assistant)<br><a href="https://github.com/Maffi-Devi/KrishiMitra-AI-Farming-Assistant"><img src="assets/krishimitra.gif" alt="KrishiMitra demo" width="260"></a> | Crop recommendation, leaf-disease detection from a photo and a Hindi/English farming chatbot, all running in the browser | Crop: **99.5%** test accuracy, 7 classifiers compared<br>Leaf disease (19 classes): **91.1%** MobileNetV2 vs 74.6% custom CNN |
+| **DigitalKawach**<br>[Website](https://digitalkawach.com) · [Code](https://github.com/Maffi-Devi/Digitalkawach)<br><a href="https://github.com/Maffi-Devi/Digitalkawach"><img src="assets/digitalkawach.gif" alt="DigitalKawach demo" width="260"></a> | Scam detection for SMS, calls, links and email: rule engine, LLM analysis (Groq LLaMA) and VirusTotal URL reputation | Round 2, India AI Impact Buildathon 2026 (**40,000+** participants) |
 
 ## Tech stack
 
@@ -74,10 +43,8 @@ I train machine learning models, build LLM agents that run in production every d
 
 ## Experience
 
-- **Founder & Lead Developer**, A&N Web Services · Jan 2026 – present
-- **AI & Programming Instructor**, Zed-King Group of Institutions · Jul 2024 – present
-- **Programming & IoT Instructor**, Zed-King Group of Institutions · Jul 2022 – present
-- **MyGov Campus Ambassador**, Government of India · Sep 2026 – present
+- **AI & Programming Instructor** (full-time), Zed-King Group of Institutions · Jul 2022 – present
+- **Founder & AI Engineer** (part-time), [A&N Web Services](https://www.anwebservice.com) · Jan 2026 – present
 
 ## Certifications
 
@@ -85,11 +52,6 @@ I train machine learning models, build LLM agents that run in production every d
 - Google Certified Educator, Level 2 (2026)
 - NIELIT Training of Trainers: Emerging Technologies
 - PTE Academic, overall 81
-
-## Client websites
-
-- **Sun Rise Sr. Sec. School, Kaithal:** 15-page CBSE school website with SEO and schema markup · [Live](https://sunriseschoolkaithal.in) · [Code](https://github.com/Sun-Rise-School-Kaithal/Sun-Rise-Sen-Sec-School-Website-)
-- **Zed-King Institute of Fire & Safety:** institute website and local SEO across 23 districts · [Live](https://zedkingfire.com)
 
 ## Contribution activity
 
